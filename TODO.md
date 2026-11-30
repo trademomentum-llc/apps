@@ -99,3 +99,12 @@ The self-hosted compiler's single-pass lookup failed, reading garbage from
 - [ ] Commit and publish the branch after user review.
 - [ ] Confirm GitHub CodeQL closes alerts 171 through 176 on the published commit.
 - [ ] Separately classify the eight redacted historical Gitleaks matches in four removed dataset files before deciding whether Git history must be rewritten.
+
+## 2026-11-30 Local Dependency Security Remediation
+
+- [x] Verify the exact repository, default branch, HEAD, and live open-alert state.
+- [x] Audit npm and Rust lockfiles, source patterns, workflows, and current-tree secrets.
+- [x] Apply minimal patched npm overrides and targeted Rust lockfile updates.
+- [x] Keep the six root project records visible despite global ignore rules.
+- [ ] Review and publish the local remediation through a separately authorized workflow.
+- [ ] Re-run live GitHub alerts after any future publication; local scans do not mutate hosted alert state.

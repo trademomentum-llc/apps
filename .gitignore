@@ -1,6 +1,14 @@
 # Build artifacts
 /target
 
+# Keep required project records visible despite global ignore rules.
+!AGENTS.md
+!REQUIREMENTS.md
+!DESIGN.md
+!TECHNICAL.md
+!CHANGELOG.md
+!TODO.md
+
 # Python bytecode and interpreter caches
 __pycache__/
 *.py[cod]
