@@ -6,6 +6,13 @@ Format: [Semantic Versioning](https://semver.org/). Each entry includes the date
 
 ---
 
+## [Unreleased] - 2026-11-30
+
+### Security
+- Updated development-only npm transitive resolutions to `glob` 13.0.7, `minimatch` 11.0.1, and `ip-address` 10.7.4 for three moderate advisories.
+- Updated Rust lockfile resolutions to `ctutils` 0.4.4, `url` 2.5.9, `form_urlencoded` 1.2.3, and `webpki-roots` 1.0.10 for three RustSec vulnerability notices.
+- Added required root project records and repository-local ignore negations; existing immutable specification content was preserved.
+
 ## [0.5.0] - 2026-03-10
 
 ### Added
